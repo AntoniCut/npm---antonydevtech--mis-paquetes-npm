@@ -20,6 +20,7 @@ const DEST = '/home/antonydev/antonydev-desarrollos/npm';
 const PACKAGES = [
     '@antonydevtech/dev-logger',
     '@antonydevtech/jquery-spa-core',
+    '@antonydevtech/spa-build',
     '@antonydevtech/spa-loading-effect',
     '@antonydevtech/spa-server',
     '@antonydevtech/vanilla-spa-core',

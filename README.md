@@ -10,6 +10,7 @@ Los datos salen del registry público de npm y se regeneran con `node actualizar
 |---|---|---|
 | `@antonydevtech/dev-logger` | 0.0.0-stage, 0.1.0, 0.1.1 | 0.1.1 |
 | `@antonydevtech/jquery-spa-core` | 0.0.0-stage, 0.1.0 | 0.1.0 |
+| `@antonydevtech/spa-build` | 0.0.0-stage, 0.1.0 | 0.1.0 |
 | `@antonydevtech/spa-loading-effect` | 0.0.0-stage, 0.1.0 | 0.1.0 |
 | `@antonydevtech/spa-server` | 0.0.0-stage, 0.1.0 | 0.1.0 |
 | `@antonydevtech/vanilla-spa-core` | 0.0.0-stage, 0.1.0 | 0.1.0 |
