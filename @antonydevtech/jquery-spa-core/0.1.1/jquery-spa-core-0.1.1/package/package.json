@@ -1,0 +1,52 @@
+{
+  "name": "@antonydevtech/jquery-spa-core",
+  "version": "0.1.1",
+  "description": "Motor SPA jQuery v6: plugin spaWithMethodLoadFromJQuery, loaders de jQuery y jQuery UI, y start() para el navegador",
+  "keywords": [
+    "jquery",
+    "jquery-plugin",
+    "spa",
+    "jquery-ui",
+    "router",
+    "lazy-loading",
+    "import-maps"
+  ],
+  "author": "Antonio Francisco Cutillas García",
+  "license": "ISC",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+    "directory": "packages/jquery-spa-core"
+  },
+  "types": "./types/jquery-spa-core-package.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./types/jquery-spa-core-package.d.ts",
+      "default": "./src/start.js"
+    },
+    "./start.js": {
+      "types": "./types/jquery-spa-core-package.d.ts",
+      "default": "./src/start.js"
+    }
+  },
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@antonydevtech/dev-logger": "0.1.2"
+  },
+  "devDependencies": {
+    "jsdom": "^31.2.0"
+  },
+  "scripts": {
+    "test": "node --test --experimental-test-module-mocks 'test/*.test.js'"
+  }
+}
