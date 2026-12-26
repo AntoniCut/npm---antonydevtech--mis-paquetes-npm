@@ -1,0 +1,8 @@
+#  -----  secretos: nunca versionar los códigos de recuperación de npm  -----
+npm_recovery_codes.txt
+
+#  -----  caché local de herramientas (Gentle Shell / registro de skills)  -----
+/.atl/
+
+#  -----  notas de trabajo locales  -----
+/workflows/

@@ -1,0 +1,155 @@
+{
+  "_id": "@antonydevtech/spa-server",
+  "_rev": "2-98769ed733662fd23c11fb819c51fb6c",
+  "name": "@antonydevtech/spa-server",
+  "dist-tags": {
+    "latest": "0.1.0"
+  },
+  "versions": {
+    "0.0.0-stage": {
+      "name": "@antonydevtech/spa-server",
+      "version": "0.0.0-stage",
+      "_id": "@antonydevtech/spa-server@0.0.0-stage",
+      "stub": true,
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
+      "dist": {
+        "shasum": "157e3c5e8cf127b76265d182407b0514e6b62fd7",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/spa-server/-/spa-server-0.0.0-stage.tgz",
+        "fileCount": 2,
+        "integrity": "sha512-GFCWX+bLvhVMsmUlk0UbNxNuQjFLi/it7T+wnmRpy/e0HZLBN8WxhecCAzaW3/zWUB+CUyx3vBNLQCJTwsEhqg==",
+        "signatures": [
+          {
+            "sig": "MEUCIQCvRjo02PWs7cmgWTYOIrws37pfE+8sCfGetcKX7IGAwAIgb1nLy2mejAuIYFzShvBvnY5L7CJCkf46lF9WuSjN7rs=",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          }
+        ],
+        "unpackedSize": 347
+      },
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "description": "Temporary package placeholder for staged publishing",
+      "directories": {}
+    },
+    "0.1.0": {
+      "_id": "@antonydevtech/spa-server@0.1.0",
+      "dist": {
+        "shasum": "fdce3660decfd745a4203305d0f160d1393ac943",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/spa-server/-/spa-server-0.1.0.tgz",
+        "fileCount": 13,
+        "integrity": "sha512-RzGmrbXVmfxwmZnY7x2WrLxzInTuEh117ee+rCBa3t7foyaZzm2djDv4VrvKsedYVuThAGw9o3WQwZviTUvcog==",
+        "signatures": [
+          {
+            "sig": "MEYCIQDFILA3vY8QxEh/nTcZmc0BZQN60xmy/ONsy5eqd43nKgIhAPdnu6eSWioj7o0m00UdrGetYgXqk93CvrIIrklVDECZ",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          },
+          {
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+            "sig": "MEQCIGOya3rjcGctahnG4Qvd5FZokeXebeZ/r7VgMEJUShyLAiAafXns2zr4GDlsUl9sHny9dyV/GhkmonsaC567o/eEfA=="
+          }
+        ],
+        "unpackedSize": 79009
+      },
+      "name": "@antonydevtech/spa-server",
+      "type": "module",
+      "author": "Antonio Francisco Cutillas García",
+      "engines": {
+        "node": ">=24.0.0"
+      },
+      "exports": {
+        "./package.json": "./package.json",
+        "./site-base.js": "./src/site-base.js",
+        "./dev-server.js": "./src/dev-server.js",
+        "./engine-shell.js": "./src/engine-shell.js",
+        "./preview-server.js": "./src/preview-server.js",
+        "./stop-dev-server.js": "./src/stop-dev-server.js",
+        "./stop-preview-server.js": "./src/stop-preview-server.js"
+      },
+      "license": "ISC",
+      "scripts": {
+        "test": "node --test 'test/*.test.js'"
+      },
+      "version": "0.1.0",
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "keywords": [
+        "spa",
+        "dev-server",
+        "preview-server",
+        "browser-sync",
+        "express",
+        "site-base",
+        "import-maps",
+        "node"
+      ],
+      "repository": {
+        "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+        "type": "git",
+        "directory": "packages/spa-server"
+      },
+      "description": "Servidores de desarrollo y preview locales para la SPA: SITE_BASE, shell por motor, API opcional y parada por puerto",
+      "directories": {},
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
+      "_nodeVersion": "24.22.3",
+      "dependencies": {
+        "dotenv": "^16.4.7",
+        "express": "^5.1.0",
+        "browser-sync": "^3.0.3",
+        "@antonydevtech/dev-logger": "0.1.1"
+      },
+      "publishConfig": {
+        "access": "public"
+      },
+      "_hasShrinkwrap": false,
+      "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/spa-server_0.1.0_1797790692018_0.8206677971126468"
+      }
+    }
+  },
+  "time": {
+    "created": "2026-12-20T18:16:56.840Z",
+    "modified": "2026-12-20T18:18:12.285Z",
+    "0.0.0-stage": "2026-12-20T18:16:56.840Z",
+    "0.1.0": "2026-12-20T18:18:12.127Z"
+  },
+  "description": "Servidores de desarrollo y preview locales para la SPA: SITE_BASE, shell por motor, API opcional y parada por puerto",
+  "maintainers": [
+    {
+      "name": "antonydevtech",
+      "email": "antonicut@gmail.com"
+    }
+  ],
+  "readme": "# @antonydevtech/spa-server\n\nRuntime local de la SPA: el servidor de desarrollo, el de preview y los módulos que comparten con el build —`site-base.js`, `engine-shell.js` y el cierre por puerto.\n\n- Versión del paquete: **0.1.0**.\n- Requiere **Node >= 24** (ESM; la suite corre con `node --test`).\n- Dependencias de runtime: `@antonydevtech/dev-logger`, `browser-sync`, `dotenv` y `express`.\n\n## Instalación\n\n```bash\nnpm install --save-dev @antonydevtech/spa-server\n```\n\n## Módulos\n\n| Export | Qué hace |\n|---|---|\n| `@antonydevtech/spa-server/site-base.js` | Expone `base`: la base pública del sitio (`SITE_BASE` en Node, `<base href>` en el navegador), validada y sin `/` final |\n| `@antonydevtech/spa-server/engine-shell.js` | `normalizeEngine()`, `resolveConfiguredEngine()` y `resolveEngineShell()`: motor `jquery` o `vanilla` y filtrado del shell `@engine:*` |\n| `@antonydevtech/spa-server/dev-server.js` | Servidor de desarrollo con BrowserSync, live reload, PHP opcional y `api/src/app.js` opcional |\n| `@antonydevtech/spa-server/preview-server.js` | Sirve `dist/` con fallback de la SPA; `--open` abre el navegador |\n| `@antonydevtech/spa-server/stop-dev-server.js` | Detiene la instancia de desarrollo de este proyecto |\n| `@antonydevtech/spa-server/stop-preview-server.js` | Detiene la instancia de preview de este proyecto |\n\nLas entradas CLI se ejecutan con `node`:\n\n```bash\nnode node_modules/@antonydevtech/spa-server/src/dev-server.js\nnode node_modules/@antonydevtech/spa-server/src/preview-server.js --open\nnode node_modules/@antonydevtech/spa-server/src/stop-dev-server.js\nnode node_modules/@antonydevtech/spa-server/src/stop-preview-server.js\n```\n\n## Variables de entorno\n\n| Variable | Uso | Por defecto |\n|---|---|---|\n| `SITE_BASE` | Prefijo público del sitio; vacío o `/` para la raíz | obligatoria en Node: el módulo lanza si falta |\n| `DEV_SERVER_PORT` | Puerto de partida del servidor de desarrollo | `9876` |\n| `PREVIEW_SERVER_PORT` | Puerto de partida del preview | `8765` |\n| `SPA_ENGINE` | Motor de la SPA (`jquery` o `vanilla`); gana sobre `spa.config.js` | el de `spa.config.js`, o `jquery` |\n\nSi el puerto de partida está ocupado, el servidor prueba los 19 siguientes; los stop scripts usan el mismo rango. `site-base.js` lee `SITE_BASE` al importarse, así que el proyecto tiene que cargar `dotenv/config` antes.\n\n## Qué espera del proyecto que lo consume\n\n- `index.html` en la raíz y la carpeta `app/` con los assets del build: el dev server sirve la raíz del proyecto, observa `app/**/*` para el live reload y responde `index.html` filtrado por motor y con `%SITE_BASE%` resuelto.\n- `spa.config.js` con `export default { engine: 'jquery' | 'vanilla' }`: el servidor de desarrollo lo importa siempre y `SPA_ENGINE`, si tiene valor, gana sobre ese campo.\n- `dist/` con `index.html` para el preview; lo produce el build del proyecto.\n- Opcional: `api/src/app.js` que exporte `createApp()` para montar la API en `{SITE_BASE}/api` (con `SITE_BASE` vacío, `/api`) en el dev server.\n- Opcional: archivos `.php`, que se ejecutan con `php-cgi` si está instalado.\n\nLos scripts de parada solo detienen el proceso que ejecuta el script del servidor **de este proyecto** —desde el monorepo (`packages/spa-server/src/...`) o desde el paquete instalado (`node_modules/@antonydevtech/spa-server/src/...`)— y cuyo `cwd` es el directorio del proyecto; usan `ss`, `ps` y `/proc` (Linux).\n\n## Tipos\n\n`types/spa-server-package.d.ts` declara los módulos para el `checkJs` de este repositorio. El `package.json` no lleva campo `\"types\"`: la primera versión entrega el JS.\n\n## Licencia\n\nISC. Ver `LICENSE`.\n",
+  "readmeFilename": "",
+  "keywords": [
+    "spa",
+    "dev-server",
+    "preview-server",
+    "browser-sync",
+    "express",
+    "site-base",
+    "import-maps",
+    "node"
+  ],
+  "repository": {
+    "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+    "type": "git",
+    "directory": "packages/spa-server"
+  },
+  "author": "Antonio Francisco Cutillas García",
+  "license": "ISC"
+}

@@ -1,0 +1,202 @@
+{
+  "_id": "@antonydevtech/dev-logger",
+  "_rev": "3-dfcf7906f7f0a14e8b771362070c79c7",
+  "name": "@antonydevtech/dev-logger",
+  "dist-tags": {
+    "latest": "0.1.1"
+  },
+  "versions": {
+    "0.0.0-stage": {
+      "name": "@antonydevtech/dev-logger",
+      "version": "0.0.0-stage",
+      "_id": "@antonydevtech/dev-logger@0.0.0-stage",
+      "stub": true,
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
+      "dist": {
+        "shasum": "96d772327b8eccc990c0c95ec63bc99587ffe671",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/dev-logger/-/dev-logger-0.0.0-stage.tgz",
+        "fileCount": 2,
+        "integrity": "sha512-w4Cn4m5dl6LFnu5l1qGBjwFMAewUrhw6nkDb6xZzWhi4zwv9RQbK736H470gGC8UcY0M1BWXjfpqtQ3E6woJtA==",
+        "signatures": [
+          {
+            "sig": "MEQCIFvmiOxJ8ocY3slVk+FscTYAG2pLHY7bOqk/WBhhjBtJAiBXqGIvlEK1imicLwPSSOTYPx4MPl5hAQ96FTMMnYqUBQ==",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          }
+        ],
+        "unpackedSize": 347
+      },
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "description": "Temporary package placeholder for staged publishing",
+      "directories": {}
+    },
+    "0.1.0": {
+      "name": "@antonydevtech/dev-logger",
+      "version": "0.1.0",
+      "author": "Antonio Francisco Cutillas García",
+      "license": "ISC",
+      "_id": "@antonydevtech/dev-logger@0.1.0",
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
+      "dist": {
+        "shasum": "6bf5528951a7c97fbcd4f43c7ce248d1b6dbcb74",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/dev-logger/-/dev-logger-0.1.0.tgz",
+        "fileCount": 9,
+        "integrity": "sha512-B+PvXLleXXJPYSIsgDe/eyB3Vqpw7FV3M/QZHACU7+FbS9lxAAlBiGPCpYClFRmr0z+OkEvpf9qKwDxwLoDtMg==",
+        "signatures": [
+          {
+            "sig": "MEUCIDDCcUDJ4NzYlX8iyHsxOsAqdpLN3sZpoyFZlsWpijl/AiEA8/sfc73/HdA9vLlqm+wQFGmJ7cA+NZbf8BzO84E4Ty8=",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          },
+          {
+            "sig": "MEYCIQDkKLD06VP/xKq54EVPr2ec7UB4jfmavfQtHSW2+4lWjAIhAMtN+ZirC5j8rYADhNczcPNT60PG4j2AXoqz7hbT+6Rv",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          }
+        ],
+        "unpackedSize": 27636
+      },
+      "type": "module",
+      "engines": {
+        "node": ">=24.0.0"
+      },
+      "exports": {
+        ".": "./src/index.js",
+        "./global.js": "./src/global.js",
+        "./package.json": "./package.json"
+      },
+      "scripts": {
+        "test": "node --test"
+      },
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "repository": {
+        "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+        "type": "git",
+        "directory": "packages/dev-logger"
+      },
+      "description": "Logger de desarrollo para navegador y Node: niveles, colores y banner sin dependencias",
+      "directories": {},
+      "_nodeVersion": "24.22.3",
+      "publishConfig": {
+        "access": "public"
+      },
+      "_hasShrinkwrap": false,
+      "_npmOperationalInternal": {
+        "tmp": "tmp/dev-logger_0.1.0_1796595093963_0.8284069451755778",
+        "host": "s3://npm-registry-packages-npm-production"
+      }
+    },
+    "0.1.1": {
+      "_id": "@antonydevtech/dev-logger@0.1.1",
+      "bugs": {
+        "url": "https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla/issues"
+      },
+      "dist": {
+        "shasum": "ea8ea6b15b3e71bdfe220fd055819c11465f7f3d",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/dev-logger/-/dev-logger-0.1.1.tgz",
+        "fileCount": 10,
+        "integrity": "sha512-pISgVOqaSjiI6r//UzUmGmDI7TWHOrflLRVMKJ9anWBU9viBPDXaq782pylgAgqPDXLRXbU9sFAJd/fkC2Vfrg==",
+        "signatures": [
+          {
+            "sig": "MEUCIBrAjrcaxD7OM+eY1UXgUlMrazrNRdgf2OfhczLPDzHEAiEAg6YIgZDqbuigvUiRNEMXdnkfeMzphUzadw7807rrzQU=",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          },
+          {
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+            "sig": "MEUCIADSWaV2C24BAOfV09CtR8AQff4zwnA2TptNYFDgb0fuAiEAqqjgo1WP2Ho0PWzBVJLmQpu/vSQYBh1ObbBrkHPH/80="
+          }
+        ],
+        "unpackedSize": 28482
+      },
+      "name": "@antonydevtech/dev-logger",
+      "type": "module",
+      "author": {
+        "name": "Antonio Francisco Cutillas García"
+      },
+      "engines": {
+        "node": ">=24.0.0"
+      },
+      "exports": {
+        ".": "./src/index.js",
+        "./global.js": "./src/global.js",
+        "./package.json": "./package.json"
+      },
+      "gitHead": "4b518278eb3344cc37f427670d260ae4041f8cb9",
+      "license": "ISC",
+      "scripts": {
+        "test": "node --test"
+      },
+      "version": "0.1.1",
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "homepage": "https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla#readme",
+      "repository": {
+        "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+        "type": "git",
+        "directory": "packages/dev-logger"
+      },
+      "_npmVersion": "11.19.1",
+      "description": "Logger de desarrollo para navegador y Node: niveles, colores y banner sin dependencias",
+      "directories": {},
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
+      "_nodeVersion": "24.22.3",
+      "publishConfig": {
+        "access": "public"
+      },
+      "_hasShrinkwrap": false,
+      "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/dev-logger_0.1.1_1797113861541_0.6482848482672753"
+      }
+    }
+  },
+  "time": {
+    "created": "2026-12-06T22:10:18.065Z",
+    "modified": "2026-12-12T22:17:41.788Z",
+    "0.0.0-stage": "2026-12-06T22:10:18.065Z",
+    "0.1.0": "2026-12-06T22:11:34.073Z",
+    "0.1.1": "2026-12-12T22:17:41.647Z"
+  },
+  "author": {
+    "name": "Antonio Francisco Cutillas García"
+  },
+  "license": "ISC",
+  "repository": {
+    "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+    "type": "git",
+    "directory": "packages/dev-logger"
+  },
+  "description": "Logger de desarrollo para navegador y Node: niveles, colores y banner sin dependencias",
+  "maintainers": [
+    {
+      "name": "antonydevtech",
+      "email": "antonicut@gmail.com"
+    }
+  ],
+  "readme": "# @antonydevtech/dev-logger\n\nLogger de desarrollo para navegador y Node, sin dependencias. Añade `[scope]`,\nfiltra por nivel y usa `%c` en el navegador o salida plana en Node.\n\n## Instalación\n\n```bash\npnpm add @antonydevtech/dev-logger\n```\n\n## Uso\n\n```js\nimport { createLogger } from '@antonydevtech/dev-logger';\n\nconst log = createLogger({\n    scope: 'mi-app',\n    version: '1.0.0',\n});\n\nlog.banner();\nlog.section('Routing');\nlog.info('ruta cargada', { path: '/demo' });\nlog.success('listo');\nlog.warn('aviso');\nlog.error('fallo', new Error('detalle'));\nlog.debug('detalle');\n```\n\n## Opciones\n\n`createLogger(options)` devuelve un logger congelado. `scope` es obligatorio y no vacío.\n\n| Opción | Tipo | Por defecto | Descripción |\n| --- | --- | --- | --- |\n| `scope` | `string` | — | Prefijo `[scope]` de cada salida. Obligatorio. |\n| `version` | `string` | `''` | Versión que muestra `banner()`. |\n| `level` | `'debug' \\| 'info' \\| 'success' \\| 'warn' \\| 'error' \\| 'silent'` | `'debug'` | Severidad mínima que se imprime. |\n| `color` | `true \\| false \\| 'auto'` | `'auto'` | `'auto'` usa `%c` solo en navegador. |\n| `console` | `Console` | `globalThis.console` | Consola de salida; inyectable para tests. |\n\n## Métodos\n\n| Método | Nivel | Salida |\n| --- | --- | --- |\n| `banner(message?)` | presentación | Franja de arranque con `scope`, `version` y mensaje. |\n| `section(title?)` | presentación | Separador de sección. |\n| `debug(...args)` | `debug` | Detalle de depuración. |\n| `info(...args)` | `info` | Información general. |\n| `success(...args)` | `success` | Confirmación. |\n| `warn(...args)` | `warn` | Aviso. |\n| `error(...args)` | `error` | Error. |\n\nLos argumentos se pasan crudos a la consola: los objetos no se serializan.\n\n## Navegador y Node\n\n- En navegador, `color: 'auto'` usa `%c` y colores.\n- En Node, la salida es plana: `[scope] mensaje`.\n- `level: 'silent'` apaga todas las salidas.\n- El logger no hace monkey-patch de `console` ni registra instancias globales.\n\n## Scripts clásicos\n\nUn script clásico no puede importar un módulo ESM. Un módulo puente publica\nla fábrica en `globalThis.DevLogger`:\n\n```html\n<script type=\"module\">\n    import '@antonydevtech/dev-logger/global.js';\n</script>\n\n<script>\n    const log = globalThis.DevLogger.createLogger({\n        scope: 'mi-script-clasico',\n    });\n</script>\n```\n\nEl import map o el bundler del sitio tiene que resolver `@antonydevtech/dev-logger`.\n\n## Producción\n\nEl paquete incluye `src/index.prod.js`, el entrypoint no-op que el build de este\nframework usa para reemplazar el logger completo en producción. No es un export\npúblico: el paquete publicado sigue exponiendo el logger de desarrollo en `.`.\n\n## Licencia\n\nISC.\n",
+  "readmeFilename": "README.md",
+  "homepage": "https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla#readme",
+  "bugs": {
+    "url": "https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla/issues"
+  }
+}

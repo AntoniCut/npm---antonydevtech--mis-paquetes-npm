@@ -1,0 +1,147 @@
+{
+  "_id": "@antonydevtech/spa-loading-effect",
+  "_rev": "2-6ddbd6908f478b17638d997345219387",
+  "name": "@antonydevtech/spa-loading-effect",
+  "dist-tags": {
+    "latest": "0.1.0"
+  },
+  "versions": {
+    "0.0.0-stage": {
+      "name": "@antonydevtech/spa-loading-effect",
+      "version": "0.0.0-stage",
+      "_id": "@antonydevtech/spa-loading-effect@0.0.0-stage",
+      "stub": true,
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
+      "dist": {
+        "shasum": "b8d732cb883b8f59633e1ae48efc929087216e35",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/spa-loading-effect/-/spa-loading-effect-0.0.0-stage.tgz",
+        "fileCount": 2,
+        "integrity": "sha512-PV3sOR5ZcsQTi8U/Jpg6vPq9NtndpimN6QHR20sFFlPJEgvShEEkb7aXpmBz+l84CEmnw87X/TQSaZDwnHWMpQ==",
+        "signatures": [
+          {
+            "sig": "MEQCIAZRu2vNJFF8msClzBb9LNT+p80kBOXTN9E3szZ4ryjrAiBzKGoLA4uHvzrXDPMKJgWu6oCvaXZ1F57T00T5jwUYyw==",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          }
+        ],
+        "unpackedSize": 355
+      },
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "description": "Temporary package placeholder for staged publishing",
+      "directories": {}
+    },
+    "0.1.0": {
+      "_id": "@antonydevtech/spa-loading-effect@0.1.0",
+      "dist": {
+        "shasum": "4da6cea69fbc8d4743fba0a500b0e16b8cd5c6de",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/spa-loading-effect/-/spa-loading-effect-0.1.0.tgz",
+        "fileCount": 7,
+        "integrity": "sha512-Aa4snsFICyyUTtWtN+ugqebFTV8XcR5luxOdAmxzqvx+zq/WFwJe5kBFR7EXTynZWXgUM9fL5WwBJLJnxfwp1g==",
+        "signatures": [
+          {
+            "sig": "MEQCIGBJGfHe7HlhuSd5Ys9z7BSQLeQpFy1YH1YznJDew6yPAiAA2IDgUpHGEZLsCRygZnXHLOyhorgDilMZQ4zU0sC54g==",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          },
+          {
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+            "sig": "MEQCIFkedcxcmTIPHMFS33zHQ8/SmDkvx3kPx3qOE3rTk4fmAiAnUPoKOW3KkMM1fbfT68pipMpko97iq3uOfj/1CmrfqA=="
+          }
+        ],
+        "unpackedSize": 14487
+      },
+      "name": "@antonydevtech/spa-loading-effect",
+      "type": "module",
+      "author": "Antonio Francisco Cutillas García",
+      "engines": {
+        "node": ">=24.0.0"
+      },
+      "exports": {
+        ".": "./src/effect-loading-page.js",
+        "./package.json": "./package.json",
+        "./effect-loading-page.js": "./src/effect-loading-page.js"
+      },
+      "license": "ISC",
+      "scripts": {
+        "test": "node --test 'test/*.test.js'"
+      },
+      "version": "0.1.0",
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "keywords": [
+        "spa",
+        "loader",
+        "loading-effect",
+        "fade",
+        "import-maps",
+        "browser"
+      ],
+      "repository": {
+        "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+        "type": "git",
+        "directory": "packages/spa-loading-effect"
+      },
+      "description": "Loader inicial de la SPA para el navegador: effectLoadingPage() funde #loader y #layout cuando carga la primera ruta",
+      "directories": {},
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
+      "_nodeVersion": "24.22.3",
+      "dependencies": {
+        "@antonydevtech/dev-logger": "0.1.1"
+      },
+      "publishConfig": {
+        "access": "public"
+      },
+      "_hasShrinkwrap": false,
+      "devDependencies": {
+        "jsdom": "^31.2.0"
+      },
+      "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/spa-loading-effect_0.1.0_1797767082951_0.16894260697935404"
+      }
+    }
+  },
+  "time": {
+    "created": "2026-12-20T11:43:27.012Z",
+    "modified": "2026-12-20T11:44:43.227Z",
+    "0.0.0-stage": "2026-12-20T11:43:27.012Z",
+    "0.1.0": "2026-12-20T11:44:43.053Z"
+  },
+  "description": "Loader inicial de la SPA para el navegador: effectLoadingPage() funde #loader y #layout cuando carga la primera ruta",
+  "maintainers": [
+    {
+      "name": "antonydevtech",
+      "email": "antonicut@gmail.com"
+    }
+  ],
+  "readme": "# @antonydevtech/spa-loading-effect\n\nLoader inicial de la SPA: un solo export ESM de navegador, **`effectLoadingPage()`**. Mantiene visible el `#loader` hasta que carga la primera ruta y después funde el layout y retira el loader.\n\n- Versión del paquete: **0.1.0**.\n- Sin dependencias de runtime más allá de `@antonydevtech/dev-logger`.\n- Pensado para navegador con **import maps** (o un bundler ESM). No requiere Node en el cliente.\n\n## Instalación\n\n```bash\nnpm install @antonydevtech/spa-loading-effect\n```\n\n## Uso\n\n```html\n<div id=\"loader\"></div>\n<div id=\"layout\"></div>\n\n<script type=\"module\">\n    import { effectLoadingPage } from '@antonydevtech/spa-loading-effect';\n\n    effectLoadingPage();\n</script>\n```\n\n## Qué necesita en la página\n\n| Nodo | Papel |\n|---|---|\n| `#loader` | Capa de carga que se ve primero; recibe `fade-out` y se quita del DOM cuando termina la transición |\n| `#layout` | Contenedor principal; recibe `fade-in` en el siguiente `requestAnimationFrame` |\n\nEl efecto espera a que el documento esté listo y después aguarda la primera ruta:\n\n- Si `window.__spaFirstRouteLoaded` ya es verdadero, no espera nada.\n- Si no, escucha en `document` los eventos `spa:first-route-loaded` y `spa:route-load-error`, con un límite de **6000 ms**.\n- Al agotarse el límite avisa con un `warn` y oculta el loader igual (fallback).\n- Si falta `#loader` o `#layout`, registra un `error` y no toca el DOM.\n\n## El CSS no viaja en el paquete\n\nEl JS agrega las clases `fade-out` (loader) y `fade-in` (layout); las reglas y la transición son del sitio que consume el paquete. En este repositorio viven en `src/scss/components/layout/_loader.scss` y `src/scss/components/layout/_layout.scss`.\n\n## Eventos\n\n| Evento | Quién lo emite | Efecto |\n|---|---|---|\n| `spa:first-route-loaded` | El motor SPA | Dispara el fundido |\n| `spa:route-load-error` | El motor SPA | Registra el error y dispara el fundido |\n\n## Tamaño\n\nNo hay vendors ni assets: el tarball son el módulo, los tipos, este README y `LICENSE` (menos de 10 KB).\n\n## Licencia\n\nISC. Ver `LICENSE`.\n",
+  "readmeFilename": "",
+  "keywords": [
+    "spa",
+    "loader",
+    "loading-effect",
+    "fade",
+    "import-maps",
+    "browser"
+  ],
+  "repository": {
+    "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+    "type": "git",
+    "directory": "packages/spa-loading-effect"
+  },
+  "author": "Antonio Francisco Cutillas García",
+  "license": "ISC"
+}
