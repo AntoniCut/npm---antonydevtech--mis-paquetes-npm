@@ -6,7 +6,7 @@ Guía para agentes que trabajen en esta carpeta.
 
 Archivo local (espejo) de todo lo publicado en npm por la cuenta `@antonydevtech`: tarballs publicados, metadatos del registry y código descomprimido para lectura. **No es el código fuente** de los paquetes: el código de los paquetes vive en su repo de origen (los `package.json` publicados apuntan a un monorepo upstream). Ver `README.md` para la descripción completa y la estructura.
 
-Cuenta con 6 paquetes publicados (16 versiones en total): `dev-logger`, `jquery-spa-core`, `spa-build`, `spa-loading-effect`, `spa-server` y `vanilla-spa-core`, todos bajo el scope `@antonydevtech`.
+Cuenta con 6 paquetes publicados (19 versiones en total): `dev-logger`, `jquery-spa-core`, `spa-build`, `spa-loading-effect`, `spa-server` y `vanilla-spa-core`, todos bajo el scope `@antonydevtech`.
 
 ## Comandos
 

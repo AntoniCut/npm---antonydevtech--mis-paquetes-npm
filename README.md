@@ -9,10 +9,10 @@ Los datos salen del registry público de npm y se regeneran con `node actualizar
 | Paquete | Versiones | Última |
 |---|---|---|
 | `@antonydevtech/dev-logger` | 0.0.0-stage, 0.1.0, 0.1.1, 0.1.2 | 0.1.2 |
-| `@antonydevtech/jquery-spa-core` | 0.0.0-stage, 0.1.0, 0.1.1 | 0.1.1 |
+| `@antonydevtech/jquery-spa-core` | 0.0.0-stage, 0.1.0, 0.1.1, 0.1.2, 0.1.3 | 0.1.3 |
 | `@antonydevtech/spa-build` | 0.0.0-stage, 0.1.0 | 0.1.0 |
 | `@antonydevtech/spa-loading-effect` | 0.0.0-stage, 0.1.0, 0.1.1 | 0.1.1 |
-| `@antonydevtech/spa-server` | 0.0.0-stage, 0.1.0 | 0.1.0 |
+| `@antonydevtech/spa-server` | 0.0.0-stage, 0.1.0, 0.1.1 | 0.1.1 |
 | `@antonydevtech/vanilla-spa-core` | 0.0.0-stage, 0.1.0 | 0.1.0 |
 
 El detalle de cada versión (fecha, tamaño, SHA-1, estado de integridad y ruta del tarball) está en [`INDEX.md`](./INDEX.md), que se regenera en cada corrida.

@@ -1,9 +1,9 @@
 {
   "_id": "@antonydevtech/jquery-spa-core",
-  "_rev": "3-3171823b539a0a197c6c52686e3377e4",
+  "_rev": "5-4e4a4729e19cfa6e21ea4c6f5a7866f6",
   "name": "@antonydevtech/jquery-spa-core",
   "dist-tags": {
-    "latest": "0.1.1"
+    "latest": "0.1.3"
   },
   "versions": {
     "0.0.0-stage": {
@@ -112,7 +112,26 @@
       }
     },
     "0.1.1": {
+      "name": "@antonydevtech/jquery-spa-core",
+      "version": "0.1.1",
+      "keywords": [
+        "jquery",
+        "jquery-plugin",
+        "spa",
+        "jquery-ui",
+        "router",
+        "lazy-loading",
+        "import-maps"
+      ],
+      "author": "Antonio Francisco Cutillas García",
+      "license": "ISC",
       "_id": "@antonydevtech/jquery-spa-core@0.1.1",
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
       "dist": {
         "shasum": "ee0d0aa597dcc9a7dc2fe28f98d3565be1c195ce",
         "tarball": "https://registry.npmjs.org/@antonydevtech/jquery-spa-core/-/jquery-spa-core-0.1.1.tgz",
@@ -124,11 +143,155 @@
             "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
           },
           {
-            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
-            "sig": "MEUCIQDH+RLykc76sHJ7gNltAxajhyBfe8gvlfIMBm6NWqkZRgIgJdV+xfapDBQpM17OuizzXsXSEmt4SjUj7eCK42xjp1A="
+            "sig": "MEUCIQDH+RLykc76sHJ7gNltAxajhyBfe8gvlfIMBm6NWqkZRgIgJdV+xfapDBQpM17OuizzXsXSEmt4SjUj7eCK42xjp1A=",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
           }
         ],
         "unpackedSize": 4002473
+      },
+      "type": "module",
+      "types": "./types/jquery-spa-core-package.d.ts",
+      "exports": {
+        ".": {
+          "types": "./types/jquery-spa-core-package.d.ts",
+          "default": "./src/start.js"
+        },
+        "./start.js": {
+          "types": "./types/jquery-spa-core-package.d.ts",
+          "default": "./src/start.js"
+        },
+        "./package.json": "./package.json"
+      },
+      "scripts": {
+        "test": "node --test --experimental-test-module-mocks 'test/*.test.js'"
+      },
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "repository": {
+        "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+        "type": "git",
+        "directory": "packages/jquery-spa-core"
+      },
+      "description": "Motor SPA jQuery v6: plugin spaWithMethodLoadFromJQuery, loaders de jQuery y jQuery UI, y start() para el navegador",
+      "directories": {},
+      "_nodeVersion": "24.22.3",
+      "dependencies": {
+        "@antonydevtech/dev-logger": "0.1.2"
+      },
+      "publishConfig": {
+        "access": "public"
+      },
+      "_hasShrinkwrap": false,
+      "devDependencies": {
+        "jsdom": "^31.2.0"
+      },
+      "_npmOperationalInternal": {
+        "tmp": "tmp/jquery-spa-core_0.1.1_1798323321994_0.2720572394920129",
+        "host": "s3://npm-registry-packages-npm-production"
+      }
+    },
+    "0.1.2": {
+      "name": "@antonydevtech/jquery-spa-core",
+      "version": "0.1.2",
+      "keywords": [
+        "jquery",
+        "jquery-plugin",
+        "spa",
+        "jquery-ui",
+        "router",
+        "lazy-loading",
+        "import-maps"
+      ],
+      "author": "Antonio Francisco Cutillas García",
+      "license": "ISC",
+      "_id": "@antonydevtech/jquery-spa-core@0.1.2",
+      "maintainers": [
+        {
+          "name": "antonydevtech",
+          "email": "antonicut@gmail.com"
+        }
+      ],
+      "dist": {
+        "shasum": "817cea0fdf9a9f09e48eb0a5e2a57076804bab63",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/jquery-spa-core/-/jquery-spa-core-0.1.2.tgz",
+        "fileCount": 430,
+        "integrity": "sha512-G48a2X9ofa8ouv9gVZGJs3VfOjtMbeEKlISi5LDL4HpZNTEjnTpeOK9774OuK/qIzoByDYSI37Ha5e0QRN5ISw==",
+        "signatures": [
+          {
+            "sig": "MEYCIQDaYtlUUPbvHeuGdk3ATfU08sFc6lPPThtNlxhQru2AZwIhANpcepORCkKtLZFzPs7XMhz5oqkKiXa1daaNJS9jFcz9",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          },
+          {
+            "sig": "MEUCIQCTUJh1Ge1vU9QGatTac6Q+96UF1pI5upTqZ4qfTXZ5bAIgNWoFPuyYRqzKN4ZJC2Fff4jgiH+Tj+FFJl+JiUgG7H0=",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          }
+        ],
+        "unpackedSize": 4005826
+      },
+      "type": "module",
+      "types": "./types/jquery-spa-core-package.d.ts",
+      "exports": {
+        ".": {
+          "types": "./types/jquery-spa-core-package.d.ts",
+          "default": "./src/start.js"
+        },
+        "./start.js": {
+          "types": "./types/jquery-spa-core-package.d.ts",
+          "default": "./src/start.js"
+        },
+        "./package.json": "./package.json"
+      },
+      "scripts": {
+        "test": "node --test --experimental-test-module-mocks 'test/*.test.js'"
+      },
+      "_npmUser": {
+        "name": "antonydevtech",
+        "email": "antonicut@gmail.com"
+      },
+      "repository": {
+        "url": "git+https://github.com/AntoniCut/mis-frameworks-spa--framework-spa-with-jquery-and-vanilla.git",
+        "type": "git",
+        "directory": "packages/jquery-spa-core"
+      },
+      "description": "Motor SPA jQuery v6: plugin spaWithMethodLoadFromJQuery, loaders de jQuery y jQuery UI, y start() para el navegador",
+      "directories": {},
+      "_nodeVersion": "24.22.3",
+      "dependencies": {
+        "@types/jquery": "^4.0.0",
+        "@antonydevtech/dev-logger": "0.1.2"
+      },
+      "publishConfig": {
+        "access": "public"
+      },
+      "_hasShrinkwrap": false,
+      "devDependencies": {
+        "jsdom": "^31.2.0"
+      },
+      "_npmOperationalInternal": {
+        "tmp": "tmp/jquery-spa-core_0.1.2_1798372392886_0.15673948032935237",
+        "host": "s3://npm-registry-packages-npm-production"
+      }
+    },
+    "0.1.3": {
+      "_id": "@antonydevtech/jquery-spa-core@0.1.3",
+      "dist": {
+        "shasum": "ebf50cb56b7eab39f44d990b7440ec115618879f",
+        "tarball": "https://registry.npmjs.org/@antonydevtech/jquery-spa-core/-/jquery-spa-core-0.1.3.tgz",
+        "fileCount": 430,
+        "integrity": "sha512-tiM87gbzhbNkmzWiT7ELowUi5JVjDnckWPV/6SpvgqVm3tphrVK7Raj4CeICYVuJMVCHXhCNXGCdg6pxQpePEg==",
+        "signatures": [
+          {
+            "sig": "MEYCIQDICyBVbbfNMCm44rMleVqahCjNDgcklyOndZ5o8Hk3owIhAOQ+wKkI0v/x39SEQaVYsehb8KatVv5tIelUO0yvC2g9",
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+          },
+          {
+            "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+            "sig": "MEUCIQClb/FPkTgGsMkNUhKWPwF0h6XbHzsaF7UFGoTUcwtudQIgVN1ul8FmtFW7EfTgnRRFgu0xalSXcSg9GrIg/iwXLvY="
+          }
+        ],
+        "unpackedSize": 4005859
       },
       "name": "@antonydevtech/jquery-spa-core",
       "type": "module",
@@ -149,7 +312,7 @@
       "scripts": {
         "test": "node --test --experimental-test-module-mocks 'test/*.test.js'"
       },
-      "version": "0.1.1",
+      "version": "0.1.3",
       "_npmUser": {
         "name": "antonydevtech",
         "email": "antonicut@gmail.com"
@@ -178,6 +341,7 @@
       ],
       "_nodeVersion": "24.22.3",
       "dependencies": {
+        "@types/jquery": "^4.0.0",
         "@antonydevtech/dev-logger": "0.1.2"
       },
       "publishConfig": {
@@ -189,16 +353,18 @@
       },
       "_npmOperationalInternal": {
         "host": "s3://npm-registry-packages-npm-production",
-        "tmp": "tmp/jquery-spa-core_0.1.1_1798323321994_0.2720572394920129"
+        "tmp": "tmp/jquery-spa-core_0.1.3_1798388691013_0.6550344726675023"
       }
     }
   },
   "time": {
     "created": "2026-12-13T20:03:24.837Z",
-    "modified": "2026-12-26T22:15:22.239Z",
+    "modified": "2026-12-27T16:24:51.276Z",
     "0.0.0-stage": "2026-12-13T20:03:24.837Z",
     "0.1.0": "2026-12-13T20:09:08.323Z",
-    "0.1.1": "2026-12-26T22:15:22.107Z"
+    "0.1.1": "2026-12-26T22:15:22.107Z",
+    "0.1.2": "2026-12-27T11:53:12.988Z",
+    "0.1.3": "2026-12-27T16:24:51.133Z"
   },
   "author": "Antonio Francisco Cutillas García",
   "license": "ISC",
@@ -223,6 +389,6 @@
       "email": "antonicut@gmail.com"
     }
   ],
-  "readme": "# @antonydevtech/jquery-spa-core\n\nMotor SPA para jQuery: el plugin **`spaWithMethodLoadFromJQuery`** (generación **v6**), los loaders de jQuery y jQuery UI, y `start()`. Carga vistas con `jQuery.load()`, resuelve rutas con un manifiesto ligero y trae **jQuery 4.1.0** y **jQuery UI 1.14.2** incluidos, sin peers ni instalación aparte.\n\n- Versión del paquete: **0.1.0**. Generación del plugin: **v6**.\n- Sin dependencias de runtime más allá de `@antonydevtech/dev-logger`.\n- Pensado para navegador con **import maps** (o un bundler ESM). No requiere Node en el cliente.\n\n## Instalación\n\n```bash\nnpm install @antonydevtech/jquery-spa-core\n```\n\n## Qué incluye\n\n| Parte | Contenido |\n|---|---|\n| jQuery | `4.1.0` en tres copias coherentes: módulo ESM, min clásico local y descriptor de CDN |\n| jQuery UI | `1.14.2`: min clásico, temas completos y los widgets `draggable`, `mouse`, `sortable`, `resizable`, `dialog`, `datepicker`, `button`, `controlgroup`, `checkboxradio`, `tooltip` |\n| `start()` | Carga jQuery, registra el plugin e invoca el arranque de tu sitio |\n| Loaders | Vía ESM (`load-jquery-by-import`, `load-jquery-ui-by-import`) o vía clásica con fallback CDN → local |\n\n## 1. Servir los assets\n\nEl paquete resuelve sus assets **desde su propia ubicación**, no desde una ruta fija, así que sólo tenés que dejar su `src/` en un directorio servido por tu web:\n\n```bash\n# ejemplo: public/framework/jquery-spa-core/\ncp -r node_modules/@antonydevtech/jquery-spa-core/src \\\n      public/framework/jquery-spa-core/\n```\n\nCon esa copia, los temas de jQuery UI, el min clásico de jQuery y el fallback local se resuelven solos. Si servís los temas desde otro lugar, pasá `pathThemes`.\n\n## 2. Declarar los import maps\n\nHacen falta dos especificadores: el paquete y su dependencia `@antonydevtech/dev-logger`. Van las dos formas, la exacta y la de prefijo:\n\n```html\n<script type=\"importmap\">\n{\n    \"imports\": {\n        \"@antonydevtech/jquery-spa-core\": \"./framework/jquery-spa-core/start.js\",\n        \"@antonydevtech/jquery-spa-core/\": \"./framework/jquery-spa-core/\",\n        \"@antonydevtech/dev-logger\": \"./framework/dev-logger/index.js\"\n    }\n}\n</script>\n```\n\n`@antonydevtech/dev-logger` también tiene que estar servido; su paquete publica `src/` y `types/`.\n\n## 3. Arrancar\n\n```js\nimport { start } from '@antonydevtech/jquery-spa-core';\nimport { spa } from './config/spa.js';\n\nstart({\n    isJQueryModule: true,\n    initSpa: () => spa(),\n});\n```\n\n- **`initSpa`** *(obligatorio, función)* — tu callback de arranque. Si falta, `start()` lanza `@antonydevtech/jquery-spa-core: start() requiere options.initSpa (función)`.\n- **`isJQueryModule`** *(opcional, `true`)* — `true` carga jQuery como módulo ESM; `false` usa la vía clásica con fallback CDN → local.\n\n`initSpa` recibe el control una vez que jQuery está disponible y el plugin registrado como `$.fn.spaWithMethodLoadFromJQuery`. Ahí se instancia la SPA sobre tu contenedor raíz:\n\n```js\n$('#layout').spaWithMethodLoadFromJQuery({\n    routeManifest,\n    routeModulesBase: `${base}/app/routes`,\n    base,\n    draggable: false,\n});\n```\n\n## Opciones del plugin\n\n| Opción | Tipo | Por defecto | Qué hace |\n|---|---|---|---|\n| `routeManifest` | `RouteManifest[]` | `[]` | Manifiesto de rutas: `{ id, path, file }` |\n| `routeModulesBase` | `string` | `''` | Base desde la que se importan los módulos de ruta |\n| `base` | `string` | `''` | Prefijo público del sitio, sin `/` final |\n| `draggable` | `boolean` | `false` | Carga el widget `draggable` de jQuery UI |\n| `libLoader` | `((name: string) => Promise<void>) \\| null` | `null` | Loader de widgets bajo demanda: `tooltip`, `draggable`, `sortable`, `resizable`, `dialog`, `datepicker` |\n| `pathThemes` | `string` | derivado del paquete | Carpeta de temas de jQuery UI; se lee como `${pathThemes}/${tema}/jquery-ui.min.css` |\n\n`pathThemes` por defecto apunta a los temas que vienen en el paquete (`src/libs/jquery/ui/themes`), derivados de la ubicación del propio módulo.\n\n## Rutas internas\n\nEl paquete sólo declara `.` y `./start.js` en `exports`. Para **Node o un bundler** eso significa que `@antonydevtech/jquery-spa-core/src/...` falla con `ERR_PACKAGE_PATH_NOT_EXPORTED`: no importes rutas internas por especificador, porque `start()` ya alcanza todo lo que necesita por rutas relativas.\n\nEn el navegador la historia es distinta y es la razón por la que el import map lleva **dos** entradas: la exacta resuelve el paquete, y la de prefijo (con `/` final) expone el directorio copiado, así que un import como `@antonydevtech/jquery-spa-core/libs/jquery-module/loader/load-jquery-ui-by-import.js` se resuelve contra los archivos servidos y no pasa por `exports`. Sin la entrada de prefijo, esa ruta no resuelve.\n\n## Tamaño\n\nEl tarball ocupa unos **790 KB** (unos 4,3 MB una vez descomprimido) porque incluye el árbol de vendors (jQuery, jQuery UI y sus 25 temas). Es el costo de una generación autocontenida: la generación **v7** prevé quitar el vendor y declarar `jquery` y `jquery-ui` como peers.\n\n## Licencia\n\nISC. Ver `LICENSE`.\n",
-  "readmeFilename": ""
+  "readme": "# @antonydevtech/jquery-spa-core\n\nMotor SPA para jQuery: el plugin **`spaWithMethodLoadFromJQuery`** (generación **v6**), los loaders de jQuery y jQuery UI, y `start()`. Carga vistas con `jQuery.load()`, resuelve rutas con un manifiesto ligero y trae **jQuery 4.1.0** y **jQuery UI 1.14.2** incluidos, sin peers ni instalación aparte.\n\n- Versión del paquete: **0.1.3**. Generación del plugin: **v6**.\n- Sin dependencias de runtime más allá de `@antonydevtech/dev-logger`.\n- Pensado para navegador con **import maps** (o un bundler ESM). No requiere Node en el cliente.\n\n## Instalación\n\n```bash\nnpm install @antonydevtech/jquery-spa-core\n```\n\n## Qué incluye\n\n| Parte | Contenido |\n|---|---|\n| jQuery | `4.1.0` en tres copias coherentes: módulo ESM, min clásico local y descriptor de CDN |\n| jQuery UI | `1.14.2`: min clásico, temas completos y los widgets `draggable`, `mouse`, `sortable`, `resizable`, `dialog`, `datepicker`, `button`, `controlgroup`, `checkboxradio`, `tooltip` |\n| `start()` | Carga jQuery, registra el plugin e invoca el arranque de tu sitio |\n| Loaders | Vía ESM (`load-jquery-by-import`, `load-jquery-ui-by-import`) o vía clásica con fallback CDN → local |\n\n## 1. Servir los assets\n\nEl paquete resuelve sus assets **desde su propia ubicación**, no desde una ruta fija, así que sólo tenés que dejar su `src/` en un directorio servido por tu web:\n\n```bash\n# ejemplo: public/framework/jquery-spa-core/\ncp -r node_modules/@antonydevtech/jquery-spa-core/src \\\n      public/framework/jquery-spa-core/\n```\n\nCon esa copia, los temas de jQuery UI, el min clásico de jQuery y el fallback local se resuelven solos. Si servís los temas desde otro lugar, pasá `pathThemes`.\n\n## 2. Declarar los import maps\n\nHacen falta dos especificadores: el paquete y su dependencia `@antonydevtech/dev-logger`. Van las dos formas, la exacta y la de prefijo:\n\n```html\n<script type=\"importmap\">\n{\n    \"imports\": {\n        \"@antonydevtech/jquery-spa-core\": \"./framework/jquery-spa-core/start.js\",\n        \"@antonydevtech/jquery-spa-core/\": \"./framework/jquery-spa-core/\",\n        \"@antonydevtech/dev-logger\": \"./framework/dev-logger/index.js\"\n    }\n}\n</script>\n```\n\n`@antonydevtech/dev-logger` también tiene que estar servido; su paquete publica `src/` y `types/`.\n\n## 3. Arrancar\n\n```js\nimport { start } from '@antonydevtech/jquery-spa-core';\nimport { spa } from './config/spa.js';\n\nstart({\n    isJQueryModule: true,\n    initSpa: () => spa(),\n});\n```\n\n- **`initSpa`** *(obligatorio, función)* — tu callback de arranque. Si falta, `start()` lanza `@antonydevtech/jquery-spa-core: start() requiere options.initSpa (función)`.\n- **`isJQueryModule`** *(opcional, `true`)* — `true` carga jQuery como módulo ESM; `false` usa la vía clásica con fallback CDN → local.\n\n`initSpa` recibe el control una vez que jQuery está disponible y el plugin registrado como `$.fn.spaWithMethodLoadFromJQuery`. Ahí se instancia la SPA sobre tu contenedor raíz:\n\n```js\n$('#layout').spaWithMethodLoadFromJQuery({\n    routeManifest,\n    routeModulesBase: `${base}/app/routes`,\n    base,\n    draggable: false,\n});\n```\n\n## Opciones del plugin\n\n| Opción | Tipo | Por defecto | Qué hace |\n|---|---|---|---|\n| `routeManifest` | `RouteManifestEntry[]` | `[]` | Manifiesto de rutas: `{ id, path, file }` |\n| `routeModulesBase` | `string` | `''` | Base desde la que se importan los módulos de ruta |\n| `base` | `string` | `''` | Prefijo público del sitio, sin `/` final |\n| `draggable` | `boolean` | `false` | Carga el widget `draggable` de jQuery UI |\n| `libLoader` | `((name: string) => Promise<void>) \\| null` | `null` | Loader de widgets bajo demanda: `tooltip`, `draggable`, `sortable`, `resizable`, `dialog`, `datepicker` |\n| `pathThemes` | `string` | derivado del paquete | Carpeta de temas de jQuery UI; se lee como `${pathThemes}/${tema}/jquery-ui.min.css` |\n\n`pathThemes` por defecto apunta a los temas que vienen en el paquete (`src/libs/jquery/ui/themes`), derivados de la ubicación del propio módulo.\n\n## Tipos públicos (TypeScript)\n\nEl paquete publica sus tipos en `types/jquery-spa-core-package.d.ts` (campos `types` y `exports` del `package.json`), así que el proyecto consumidor no necesita copiar declaraciones ni mantener un `types/globals.d.ts`:\n\n- `SpaPluginOptions` — opciones de `spaWithMethodLoadFromJQuery()` (las seis de la tabla anterior, todas opcionales).\n- `RouteManifestEntry` — entrada del manifiesto de rutas: `{ id, path, file }`.\n- `JquerySpaCoreStartOptions` y `start()` — arranque del core.\n- Augmentación global de `JQuery` (`jQuery.fn`): `spaWithMethodLoadFromJQuery(options: SpaPluginOptions): JQuery`, encadenable con el resto de jQuery.\n- Augmentación global de `Window`: `$` y `jQuery` (`JQueryStatic`) y `__spaFirstRouteLoaded?: boolean`.\n\n`@types/jquery@^4.0.0` viaja en `dependencies` como dependencia **solo de tipos** (no agrega código de runtime): con `checkJs` + `strict` el consumidor usa `$`, `jQuery`, `window.$` y `window.jQuery` sin declararlos a mano.\n\n```js\nimport { start } from '@antonydevtech/jquery-spa-core';\n\nconst base = '/mi-sitio';\n\n/** @type {import('@antonydevtech/jquery-spa-core').SpaPluginOptions} */\nconst options = {\n    routeManifest: [{ id: 'home', path: '/', file: 'route-home' }],\n    routeModulesBase: `${base}/app/routes`,\n    base,\n};\n\nstart({\n    isJQueryModule: true,\n    initSpa: () => $('#layout').spaWithMethodLoadFromJQuery(options),\n});\n```\n\nSi el consumidor agrega `@types/jquery` a sus propias dependencias, conviene alinear la versión a `^4.0.0` para no dejar dos copias con globales duplicados. El tarball publica el rango resuelto (`^4.0.0`), no el protocolo `catalog:` del monorepo.\n\n## Rutas internas\n\nEl paquete sólo declara `.` y `./start.js` en `exports`. Para **Node o un bundler** eso significa que `@antonydevtech/jquery-spa-core/src/...` falla con `ERR_PACKAGE_PATH_NOT_EXPORTED`: no importes rutas internas por especificador, porque `start()` ya alcanza todo lo que necesita por rutas relativas.\n\nEn el navegador la historia es distinta y es la razón por la que el import map lleva **dos** entradas: la exacta resuelve el paquete, y la de prefijo (con `/` final) expone el directorio copiado, así que un import como `@antonydevtech/jquery-spa-core/libs/jquery-module/loader/load-jquery-ui-by-import.js` se resuelve contra los archivos servidos y no pasa por `exports`. Sin la entrada de prefijo, esa ruta no resuelve.\n\n## Tamaño\n\nEl tarball ocupa unos **790 KB** (unos 4,3 MB una vez descomprimido) porque incluye el árbol de vendors (jQuery, jQuery UI y sus 25 temas). Es el costo de una generación autocontenida: la generación **v7** prevé quitar el vendor y declarar `jquery` y `jquery-ui` como peers.\n\n## Licencia\n\nISC. Ver `LICENSE`.\n",
+  "readmeFilename": "README.md"
 }
